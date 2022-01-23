@@ -65,4 +65,4 @@ const flattened = flattenJSON({
 // flattened is [ a.b.c: 'hello' ]
 ```
 
-In order to see how to chain methods, take a look at the [Chaining Methods](5.-Chaining-Methods) section.
+In order to see how to chain methods, take a look at the [Chaining Methods](Chaining-Methods) section.

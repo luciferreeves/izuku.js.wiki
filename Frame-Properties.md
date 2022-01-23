@@ -48,4 +48,4 @@ const shape = frame.shape;
 console.log(shape); // prints shape. ex: 9 x 4
 ```
 
-Now that you have a frame, you can use the frame methods to manipulate the data. Take a look at the [frame methods](3.-Frame-Methods).
+Now that you have a frame, you can use the frame methods to manipulate the data. Take a look at the [frame methods](Frame-Methods).

@@ -59,4 +59,4 @@ The above code creates a frame and prints it to the console. It looks like this:
 ╚═══════╧══════════╧══════╧════════╧═════════╝
 ```
 
-Now that you have created a frame, take a look at the [frame properties](2.-Frame-Properties).
+Now that you have created a frame, take a look at the [frame properties](Frame-Properties).

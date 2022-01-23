@@ -1,6 +1,6 @@
 ## Frame Methods
 
-There are some methods attached to the frame class. You can tap into those methods by using the dot (.) notation. Most of the methods are [chainable](5.-Chaining-Methods.md).
+There are some methods attached to the frame class. You can tap into those methods by using the dot (.) notation. Most of the methods are [chainable](Chaining-Methods).
 
 ### `data()` ![](https://img.shields.io/badge/chainable-green.svg?style=plastic)
 
@@ -206,7 +206,7 @@ The `info()` method is used to print the frame information. It takes no argument
 frame.info();
 ```
 
-If you run the `info()` method on the frame with [data defined in the Getting Started Section](https://github.com/luciferreeves/izuku.js/wiki/1.-Getting-Started), it will print the following information:
+If you run the `info()` method on the frame with [data defined in the Getting Started Section](https://github.com/luciferreeves/izuku.js/wiki/Getting-Started), it will print the following information:
 
 ```
 RangeIndex: 35 elements, 0 to 34
@@ -237,4 +237,4 @@ The `rangeIndex()` method is used to get the element at a particular index if th
 console.log(frame.rangeIndex(2));
 ```
 
-There are some helper methods which will make your workflow easier. Take a look at the [Helper Methods](4.-Helper-Methods) section.
+There are some helper methods which will make your workflow easier. Take a look at the [Helper Methods](Helper-Methods) section.
